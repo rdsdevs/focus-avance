@@ -1,0 +1,16 @@
+{
+  "proyecto": "FOCUS",
+  "actualizado": "2026-12-20T15:57:42Z",
+  "fases": [
+    { "id": "fase-1", "nombre": "Base técnica", "porcentaje": 89, "mvp": true },
+    { "id": "fase-2", "nombre": "Acceso y roles", "porcentaje": 83, "mvp": true },
+    { "id": "fase-3", "nombre": "Currículo", "porcentaje": 0, "mvp": true },
+    { "id": "fase-4", "nombre": "Importación", "porcentaje": 0, "mvp": true },
+    { "id": "fase-5", "nombre": "Planeación", "porcentaje": 0, "mvp": true },
+    { "id": "fase-6", "nombre": "Guías", "porcentaje": 0, "mvp": true },
+    { "id": "fase-7", "nombre": "Concertado", "porcentaje": 0, "mvp": true },
+    { "id": "fase-8", "nombre": "Juicios", "porcentaje": 0, "mvp": true },
+    { "id": "fase-9", "nombre": "SOFIA", "porcentaje": 0, "mvp": true },
+    { "id": "fase-10", "nombre": "Asistente", "porcentaje": 0, "mvp": true }
+  ]
+}
